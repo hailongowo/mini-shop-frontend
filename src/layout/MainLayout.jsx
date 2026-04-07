@@ -13,7 +13,6 @@ const MainLayout = ({ children }) => {
       
       {/* Gợi ý: Bạn có thể tự code thêm Footer và đặt ở đây */}
       <footer className="bg-gray-800 text-white text-center py-6 mt-auto">
-        <p>© 2026 Mini E-Commerce Project</p>
       </footer>
     </div>
   );
